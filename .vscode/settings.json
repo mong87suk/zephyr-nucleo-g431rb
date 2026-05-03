@@ -1,0 +1,10 @@
+{
+    "terminal.integrated.env.osx": {
+      "ZEPHYR_BASE": "/Users/mong/zephyrproject/zephyr",
+      "PATH": "/Users/mong/zephyr-venv/bin:${env:PATH}"
+    },
+    "python.defaultInterpreterPath": "/Users/mong/zephyr-venv/bin/python3",
+    "C_Cpp.default.compilerPath": "/Users/mong/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc",
+    "C_Cpp.default.intelliSenseMode": "gcc-arm",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json"
+  }

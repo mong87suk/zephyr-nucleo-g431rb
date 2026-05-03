@@ -1,0 +1,16 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build",
+        "type": "shell",
+        "command": "source ~/zephyr-venv/bin/activate && west build -b nucleo_g431rb . -- -DPython3_EXECUTABLE=/Users/mong/zephyr-venv/bin/python3",
+        "group": { "kind": "build", "isDefault": true }
+      },
+      {
+        "label": "Flash",
+        "type": "shell",
+        "command": "source ~/zephyr-venv/bin/activate && west flash --runner openocd"
+      }
+    ]
+  }
